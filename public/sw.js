@@ -1,5 +1,5 @@
 /* Service Worker for STUDY//HEART — Network-first for API & app shell so code never goes stale */
-const CACHE_NAME = 'study-heart-v15';
+const CACHE_NAME = 'study-heart-v17';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());

@@ -274,3 +274,31 @@
   - 시나리오 극장 상단에 **주연 파트너 선택 바(`.sc-partner-picker`)**를 추가해 5명 공략 캐릭터 중 원하는 파트너로 12종 시나리오를 플레이할 수 있습니다.
   - 기존 CG 갤러리를 **`추억 & 성취 아카이브` (`📸 이벤트 CG` · `🏆 업적 도감 16종` · `🔖 저장한 명대사`)** 3탭으로 확장하고, CG 카드의 캐릭터 타이틀도 `getThemedCharacterMeta()`로 격리해 타 과목 문구 노출을 원천 차단했습니다. PWA 캐시 버전 **`study-heart-v15`** 배포 및 라이브 QA 완료.
 - **문서·GitHub·Google Drive 동기화**: `README.md`, `HANDOFF.md`, `.gitignore`, `study_romance_vn_release.zip`를 `v15` 기준으로 최신화하고 Google Drive 인플레이스 백업 및 GitHub Public 저장소(`https://github.com/Jihwan323/study-heart-vn`) 업로드를 완료했습니다.
+
+---
+
+## 20. v16 포모도로 집중 & 사운드스케이프 · 선물 부티크 · 연속 출석 · 20종 업적 (2026-12-07)
+
+- **절차적 Web Audio 사운드스케이프 (`public/js/audio.js`)**:
+  - `setAmbientNoise('off' | 'rain' | 'cafe' | 'night')` / `getAmbientNoise()`를 구현해 `masterGain` 노드에 연결되는 절차적 필터링 노이즈(빗소리·카페·심야 환경음)를 외부 오디오 파일 없이 실시간 생성합니다.
+- **포모도로 집중 스튜디오 (`public/js/pomodoro.js`)**:
+  - `FOCUS_PRESETS`(1분 맛보기 / 15분 스프린트 / 25분 포모도로 / 50분 딥포커스), 파트너 포트레이트 및 `getCharacterVoice()` 응원 대사, 4종 사운드스케이프 필, 타이머 완료 보상(스터디 스타·호감도·BPM) 및 `sr_vn_focus_stats` 영구 누적을 구현했습니다.
+- **파트너 선물 부티크 (`public/js/gifts.js`)**:
+  - Youth 10명 + Adult 10명 총 **20명 전원**을 `favChars`에 고르게 매핑한 8종 선물 카탈로그(`GIFT_CATALOG`)와 스터디 스타 잔액 계산(`computeStarBalance()`), 취향 저격 vs 일반 선물 호감도/BPM 반응, 허브(`#hub-open-gifts`)·비밀 프로필(`#dossier-gift-btn`) 진입점을 추가했습니다.
+- **연속 출석 · 20종 업적 · 아카이브 서브타이틀 보강 (`public/js/achievements.js`, `calendar_hub.js`, `app.js`, `sw.js`)**:
+  - `ACHIEVEMENT_DEFS`를 16종에서 **20종**(`ach_focus_1`, `ach_focus_60`, `ach_gift_1`, `ach_streak_3` 추가)으로 확장하고, `getDailyStreak()`/`touchDailyStreak()` 일일 스트릭 배지(`🔥 N일 연속`)를 허브에 표시했습니다.
+  - CG 아카이브 카드의 파트너 직함 표기를 `themedMeta?.roleSubtitle || themedMeta?.subject || '스터디 파트너'`로 교정해 390px 모바일 `.top-bar .btn` 줄바꿈 방지와 함께 **`study-heart-v16`** 배포 및 QA를 완료했습니다.
+
+---
+
+## 21. v17 그랜드 UI/UX 폴리싱 · 시각 계층·모바일 정돈 (2026-12-07)
+
+- **핵심 레이아웃 & 시각 대비 대수술 (`public/css/base.css`, `vn-stage.css`, `mobile.css`)**:
+  - `base.css`: 누락되었던 `.btn-xs` 및 `.select-compact` 추가, 스티키 프로스트 글래스 `.top-bar` 단일 행 정렬(`flex-wrap: nowrap`·텍스트 말줄임), `.modal-header .btn-ghost` 필 닫기 버튼 정돈, 얇은 커스텀 스크롤바(`.modal-body`, `.mc-step-pane`, `.vn-backlog-list`), 상단 중앙 플로팅 필 `.toast-root` 적용(전체 테두리 border로 모서리 클리핑 제거).
+  - `vn-stage.css`: 히어로 배너 내 백색 글씨 대비 저하를 일으키던 `.hub-hero-content .hub-stepper`/`.hub-step`을 **어두운 반투명 프로스트 필**(`rgba(15, 10, 16, 0.45)`)과 고대비 활성 필로 교체하고, 4단계 개념 워크숍 탭(`.mc-pills`)을 4열 단일 행(`repeat(4, minmax(0, 1fr))`)으로 정렬했습니다.
+  - 파트너 카드 인물 영역(`.hub-portrait`)에 스튜디오 방사형 배경과 드롭 섀도를 적용하고 `.hub-route-actions`를 2열 그리드 + 하단 전체 폭 비밀 프로필 버튼으로 재편해 다중 줄바꿈을 제거했으며, `.hub-toolkit-bar`를 지표 바 + 균일 그리드(`.hub-tool-buttons`) 2단 커맨드 도크로 정리하고 아카이브·시나리오·미니게임·포모도로·로그 액션을 통일된 필 스타일로 정비했습니다.
+  - 포모도로 타이머 스테이지(`.pomo-timer-stage`)를 `180px × 180px`(`RADIUS = 78`)로 확장해 내부 문구가 링 테두리에 닿지 않도록 여유를 확보했습니다.
+  - `mobile.css`: `min-height: 44px` 터치 타겟을 `.btn:not(.btn-sm):not(.btn-xs)`로 한정하고 모달 탭(`.archive-tabs`, `.sc-theater-tabs`, `.mg-tabs`) 단일 행 가로 스크롤, 허브 툴 그리드 2열, `<= 520px` 개념 2×2 탭, 이중 스크롤바 방지, VN 모바일 HUD 블러를 적용했습니다.
+- **마크업·라벨 한국어화 & 라이브 QA (`public/js/calendar_hub.js`, `pomodoro.js`, `app.js`, `stage.js`, `sw.js`)**:
+  - `calendar_hub.js` 스페셜 시나리오 카드 하단 무드 태그를 한국어 매핑(`SCENARIO_MOOD_LABELS`)으로 변환하고, `stage.js` 모바일에서 `[Space]` 키보드 힌트를 `.hide-on-mobile`로 숨겼으며, `app.js` 아카이브 서브타이틀을 간결화했습니다.
+  - **`study-heart-v17`** Cloudflare Workers 배포 후 `verify_live_http_v17.mjs`, `verify_v16.mjs`(714씬), `verify_assets.py`(78/78), `unittest`(31/31), 데스크톱(`1440×900`)·모바일(`390×844`) 라이브 브라우저 QA(임시 프로필 `QA_V17` 삭제 후 `뗭민` 단독 유지 확인), Google Drive & GitHub `main` 동기화를 모두 완료했습니다.

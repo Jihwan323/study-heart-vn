@@ -287,7 +287,7 @@ export function runVnScene(containerEl, sceneConfig, ctx = {}) {
               <button type="button" class="vn-dialogue-auto-tts-btn ${audio.isAutoSpeak() ? 'is-active' : ''}" id="vn-dialogue-auto-tts" title="대사 자동 발음 켜기/끄기">${audio.isAutoSpeak() ? '자동음성 ON' : '자동음성 OFF'}</button>
               <span class="vn-tap-hint" id="vn-tap-hint" style="display:none;">💡 단어 터치=뜻</span>
             </div>
-            <div class="vn-dialogue-next" id="vn-dialogue-next">다음 ▾ [Space]</div>
+            <div class="vn-dialogue-next" id="vn-dialogue-next">다음 ▾ <span class="hide-on-mobile">[Space]</span></div>
           </div>
         </div>
 

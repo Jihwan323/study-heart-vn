@@ -26,6 +26,8 @@ import {
 import { getJapaneseSpeechStyle, setJapaneseSpeechStyle } from './japanese_story.js';
 import { MINIGAME_CATALOG, mountMinigame } from './minigames.js';
 import { SCENARIO_GENRES, getSpecialScenarios } from './scenarios.js';
+import { getFocusStats, openPomodoroModal } from './pomodoro.js';
+import { getGiftState, computeStarBalance, openGiftModal } from './gifts.js';
 import { normalizeAnswer, isClozeCorrect, shuffleArray } from './stage.js';
 
 function esc(str) {
@@ -177,6 +179,58 @@ function getHubXpStats() {
   return { xp, rank };
 }
 
+function getLocalDayKey(dateObj = new Date()) {
+  const y = dateObj.getFullYear();
+  const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+  const d = String(dateObj.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function getDailyStreak() {
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem('sr_vn_daily_streak');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return {
+          count: Math.max(1, Number(parsed.count || 1)),
+          best: Math.max(1, Number(parsed.best || 1)),
+          lastDate: parsed.lastDate || getLocalDayKey(),
+        };
+      }
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  return { count: 1, best: 1, lastDate: getLocalDayKey() };
+}
+
+export function touchDailyStreak() {
+  const today = getLocalDayKey();
+  const yesterday = getLocalDayKey(new Date(Date.now() - 86400000));
+  const cur = getDailyStreak();
+  let next = cur;
+  try {
+    if (typeof localStorage !== 'undefined') {
+      const raw = localStorage.getItem('sr_vn_daily_streak');
+      if (!raw) {
+        next = { count: 1, best: 1, lastDate: today };
+      } else if (cur.lastDate === today) {
+        next = cur;
+      } else if (cur.lastDate === yesterday) {
+        const count = cur.count + 1;
+        next = { count, best: Math.max(cur.best, count), lastDate: today };
+      } else {
+        next = { count: 1, best: cur.best, lastDate: today };
+      }
+      localStorage.setItem('sr_vn_daily_streak', JSON.stringify(next));
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  return next;
+}
+
 function resolveHubChipTheme(pack) {
   const hay = [
     pack?.id,
@@ -297,6 +351,10 @@ export function renderCalendarHub(containerEl, ctx = {}) {
   const questConceptPool = dayConceptsForQuests.length > 0 ? dayConceptsForQuests : packConceptsList;
   const studiedTotalCount = packConceptsList.filter((c) => studiedSetForQuests.has(String(c.id))).length;
   const xpStats = getHubXpStats();
+  const focusStats = getFocusStats();
+  const giftState = getGiftState();
+  const starBalance = computeStarBalance({ gameState: gs, xpStats, focusStats, giftState });
+  const dailyStreak = touchDailyStreak();
   const completedScenarioIds = Array.isArray(gs.completedScenarios) ? gs.completedScenarios.map(String) : [];
   const allScenariosList = getSpecialScenarios({ mode, completedIds: completedScenarioIds });
   const completedScenarioCount = allScenariosList.filter((s) => s.isCompleted).length;
@@ -519,10 +577,13 @@ export function renderCalendarHub(containerEl, ctx = {}) {
 
                    <div class="hub-route-actions">
                      <button type="button" class="btn btn-sm btn-secondary" id="hub-open-route-picker">
-                       🔄 루트 파트너 변경 (${romanceables.length}명)
+                       🔄 파트너 변경 (${romanceables.length}명)
                      </button>
-                     <button type="button" class="btn btn-sm btn-ghost" data-open-dossier="${esc(activePartner.id)}">
-                       ${ICONS.lock} 비밀 프로필
+                     <button type="button" class="btn btn-sm btn-secondary" id="hub-open-gifts">
+                       🎁 선물 (${starBalance}⭐)
+                     </button>
+                     <button type="button" class="btn btn-sm btn-secondary hub-route-dossier-btn" data-open-dossier="${esc(activePartner.id)}">
+                       ${ICONS.lock} 비밀 프로필 보기
                      </button>
                    </div>
                  </div>
@@ -544,6 +605,12 @@ export function renderCalendarHub(containerEl, ctx = {}) {
           <span class="hub-xp-badge" title="누적 개념 체크 XP 랭크">
             ⚡ ${esc(xpStats.rank)} · ${xpStats.xp} XP
           </span>
+          <span class="hub-streak-pill" title="연속 학습 출석일 (최고 ${dailyStreak.best}일)">
+            🔥 ${dailyStreak.count}일 연속
+          </span>
+          <span class="hub-focus-pill" title="포모도로 누적 집중 시간">
+            🍅 ${focusStats.totalMinutes}분
+          </span>
           <span class="badge ${unresolvedMistakes.length > 0 ? 'badge-accent' : ''}" id="hub-srs-badge">
             오답 노트 ${unresolvedMistakes.length}건
           </span>
@@ -562,10 +629,13 @@ export function renderCalendarHub(containerEl, ctx = {}) {
           <button type="button" class="btn btn-sm btn-secondary" id="hub-quick-scenarios">
             🎬 시나리오 (${completedScenarioCount}/${allScenariosList.length})
           </button>
-          <button type="button" class="btn btn-sm btn-ghost" id="hub-btn-analytics">
+          <button type="button" class="btn btn-sm btn-secondary" id="hub-quick-focus">
+            🍅 집중 타이머
+          </button>
+          <button type="button" class="btn btn-sm btn-secondary" id="hub-btn-analytics">
             ${ICONS.chart} 학습 분석
           </button>
-          <button type="button" class="btn btn-sm btn-ghost" id="hub-btn-gallery">
+          <button type="button" class="btn btn-sm btn-secondary" id="hub-btn-gallery">
             ${ICONS.image} 아카이브 (${unlockedCgs.length}/5)
           </button>
           ${
@@ -793,6 +863,9 @@ export function renderCalendarHub(containerEl, ctx = {}) {
                    </div>`
                 : ''
             }
+            <div style="display:flex;justify-content:flex-end;gap:8px;padding-top:4px;">
+              <button type="button" class="btn btn-sm btn-primary" id="dossier-gift-btn">🎁 ${esc(char.name)}에게 선물하기</button>
+            </div>
           </div>
         </div>
       </div>
@@ -803,6 +876,20 @@ export function renderCalendarHub(containerEl, ctx = {}) {
     modalRoot.querySelector('#dossier-close').addEventListener('click', close);
     modalRoot.querySelector('#dossier-backdrop').addEventListener('click', (e) => {
       if (e.target.id === 'dossier-backdrop') close();
+    });
+    modalRoot.querySelector('#dossier-gift-btn')?.addEventListener('click', () => {
+      audio.playSfx('click');
+      close();
+      openGiftModal(modalRoot, {
+        partner: char,
+        profile,
+        gameState: gs,
+        mode,
+        xpStats,
+        focusStats,
+        onGiftReward: ctx.onGiftReward,
+        toast: ctx.toast,
+      });
     });
   }
 
@@ -1878,6 +1965,22 @@ export function renderCalendarHub(containerEl, ctx = {}) {
       });
       if (!listEl) return;
 
+      const SCENARIO_MOOD_LABELS = {
+        heartfelt: '♥ 설렘·감성',
+        mystery: '🔍 긴장·추리',
+        rival: '⚡ 승부·라이벌',
+        comedy: '✨ 유쾌·코미디',
+        travel: '✈️ 현장·트래블',
+        epilogue: '🌅 여운·에필로그',
+        warm: '☀️ 포근·위로',
+        sweet: '💗 달콤·로맨스',
+        dramatic: '🎭 드라마틱',
+        cozy: '☕ 잔잔·힐링',
+        thrilling: '🔥 두근·긴장',
+        tense: '⚡ 긴장감',
+        romantic: '💖 로맨틱',
+      };
+
       listEl.innerHTML = scenarios
         .map(
           (sc) => `
@@ -1891,7 +1994,7 @@ export function renderCalendarHub(containerEl, ctx = {}) {
             <div class="sc-card-sub">${esc(sc.subtitle || '')}</div>
             <p class="sc-card-teaser">${esc(sc.teaser || '')}</p>
             <div class="sc-card-foot">
-              <span class="sc-mood-tag">${esc(sc.mood || '스페셜')}</span>
+              <span class="sc-mood-tag">${esc(SCENARIO_MOOD_LABELS[sc.mood] || sc.genreMeta?.label || '스페셜')}</span>
               <button type="button" class="btn btn-sm btn-primary" data-play-scenario="${esc(sc.id)}">
                 ${sc.isCompleted ? '다시 재생 ▶' : '시나리오 재생 ▶'}
               </button>
@@ -2011,6 +2114,29 @@ export function renderCalendarHub(containerEl, ctx = {}) {
   containerEl.querySelector('#hub-quick-scenarios')?.addEventListener('click', () => {
     audio.playSfx('click');
     openScenarioTheaterModal('all');
+  });
+  containerEl.querySelector('#hub-quick-focus')?.addEventListener('click', () => {
+    audio.playSfx('click');
+    openPomodoroModal(document.getElementById('modal-root'), {
+      partner: activePartner,
+      profile,
+      gameState: gs,
+      onFocusReward: ctx.onFocusReward,
+      toast: ctx.toast,
+    });
+  });
+  containerEl.querySelector('#hub-open-gifts')?.addEventListener('click', () => {
+    audio.playSfx('click');
+    openGiftModal(document.getElementById('modal-root'), {
+      partner: activePartner,
+      profile,
+      gameState: gs,
+      mode,
+      xpStats,
+      focusStats,
+      onGiftReward: ctx.onGiftReward,
+      toast: ctx.toast,
+    });
   });
   containerEl.querySelector('#hub-quick-kana')?.addEventListener('click', () => {
     audio.playSfx('click');

@@ -15,6 +15,25 @@ let currentMode = 'youth';
 let currentTrack = null;
 let loopTimer = null;
 let stepIndex = 0;
+let ambientMode = 'off';
+let ambientNodes = null;
+
+function stopAmbientNodes() {
+  if (!ambientNodes) return;
+  try {
+    ambientNodes.source?.stop?.();
+  } catch {
+    // Ignore stop error
+  }
+  try {
+    ambientNodes.source?.disconnect?.();
+    ambientNodes.filter?.disconnect?.();
+    ambientNodes.gain?.disconnect?.();
+  } catch {
+    // Ignore disconnect errors
+  }
+  ambientNodes = null;
+}
 
 let muted = typeof localStorage !== 'undefined' && localStorage.getItem(STORAGE_MUTE) === '1';
 let volume = Number.parseFloat((typeof localStorage !== 'undefined' && localStorage.getItem(STORAGE_VOL)) || '0.45');
@@ -322,6 +341,76 @@ export const audio = {
 
   getVolume() {
     return volume;
+  },
+
+  getAmbientNoise() {
+    return ambientMode;
+  },
+
+  setAmbientNoise(kind = 'off') {
+    const normalized = ['rain', 'cafe', 'night'].includes(kind) ? kind : 'off';
+    stopAmbientNodes();
+    ambientMode = normalized;
+    if (normalized === 'off') return 'off';
+
+    try {
+      const c = ensureContext();
+      if (!c || !masterGain) return 'off';
+      const bufferSize = Math.max(4096, Math.floor(c.sampleRate * 3));
+      const buffer = c.createBuffer(1, bufferSize, c.sampleRate);
+      const out = buffer.getChannelData(0);
+      let b0 = 0;
+      let b1 = 0;
+      let b2 = 0;
+      let lastOut = 0;
+      for (let i = 0; i < bufferSize; i += 1) {
+        const white = Math.random() * 2 - 1;
+        if (normalized === 'rain') {
+          b0 = 0.997 * b0 + white * 0.032;
+          out[i] = (b0 + white * 0.08) * 0.55;
+        } else if (normalized === 'cafe') {
+          b0 = 0.99886 * b0 + white * 0.0555179;
+          b1 = 0.99332 * b1 + white * 0.0750759;
+          b2 = 0.96900 * b2 + white * 0.1538520;
+          out[i] = (b0 + b1 + b2 + white * 0.05) * 0.14;
+        } else {
+          lastOut = (lastOut + 0.02 * white) / 1.02;
+          out[i] = lastOut * 2.1;
+        }
+      }
+
+      const source = c.createBufferSource();
+      source.buffer = buffer;
+      source.loop = true;
+
+      const filter = c.createBiquadFilter();
+      if (normalized === 'rain') {
+        filter.type = 'bandpass';
+        filter.frequency.value = 1100;
+        filter.Q.value = 0.65;
+      } else if (normalized === 'cafe') {
+        filter.type = 'lowpass';
+        filter.frequency.value = 650;
+      } else {
+        filter.type = 'lowpass';
+        filter.frequency.value = 320;
+      }
+
+      const gainNode = c.createGain();
+      gainNode.gain.value = normalized === 'rain' ? 0.16 : normalized === 'cafe' ? 0.18 : 0.14;
+
+      source.connect(filter);
+      filter.connect(gainNode);
+      gainNode.connect(masterGain);
+      source.start();
+
+      ambientNodes = { source, filter, gain: gainNode };
+      return normalized;
+    } catch {
+      ambientMode = 'off';
+      ambientNodes = null;
+      return 'off';
+    }
   },
 
   hasJapanese(text) {

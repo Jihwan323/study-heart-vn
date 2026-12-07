@@ -3,13 +3,15 @@ import { audio } from './audio.js';
 import { renderProfileGate } from './profile_gate.js';
 import { renderStudioView, openSettingsModal } from './studio.js';
 import { getAllCgsForRoute, getRoster, getRomanceables, getCharacterById, getThemedCharacterMeta, formatDialogueText } from './characters.js';
-import { renderCalendarHub } from './calendar_hub.js';
+import { renderCalendarHub, getDailyStreak } from './calendar_hub.js';
 import { runVnScene, getBookmarkedLines, removeBookmarkLine } from './stage.js';
 import { openMessengerModal } from './messenger.js';
 import { renderTransitionScreen } from './day_transition.js';
 import { getJapaneseSpeechStyle } from './japanese_story.js';
 import { getMilestoneScenarioForDay, buildSpecialScenarioScene } from './scenarios.js';
 import { evaluateAchievements } from './achievements.js';
+import { getFocusStats } from './pomodoro.js';
+import { getGiftState } from './gifts.js';
 import {
   buildPackGlossaryIndex,
   renderTappableJapaneseHtml,
@@ -501,6 +503,31 @@ function buildVnContext(returnTo = 'hub') {
       await persistGameState();
       toast(`미니게임 클리어! ${charName || '파트너'} 호감도 +${affinityBonus} · BPM +${bpmBonus}`, 'success');
     },
+    onFocusReward: async ({ charId, charName, minutes = 25, affinityBonus = 5, bpmBonus = 6, starBonus = 40 } = {}) => {
+      const gs = state.gameState;
+      if (gs && charId) {
+        gs.affinities[charId] = Math.max(0, Math.min(100, (gs.affinities?.[charId] || 0) + Number(affinityBonus || 0)));
+        gs.bpm[charId] = Math.max(58, Math.min(165, (gs.bpm?.[charId] || 70) + Number(bpmBonus || 0)));
+      }
+      await persistGameState();
+      toast(`🍅 ${minutes}분 집중 완료! ⭐ +${starBonus} · ${charName || '파트너'} 호감도 +${affinityBonus}`, 'success');
+      if (state.activeView === 'hub') enterHub();
+    },
+    onGiftReward: async ({ charId, charName, giftName, affinityBonus = 4, bpmBonus = 5, isFavorite = false } = {}) => {
+      const gs = state.gameState;
+      if (gs && charId) {
+        gs.affinities[charId] = Math.max(0, Math.min(100, (gs.affinities?.[charId] || 0) + Number(affinityBonus || 0)));
+        gs.bpm[charId] = Math.max(58, Math.min(165, (gs.bpm?.[charId] || 70) + Number(bpmBonus || 0)));
+      }
+      await persistGameState();
+      toast(
+        `${isFavorite ? '💖 취향 저격! ' : '🎁 '} ${charName || '파트너'}에게 「${giftName}」 전달 (호감도 +${affinityBonus})`,
+        'success'
+      );
+      if (state.activeView === 'hub') {
+        enterHub();
+      }
+    },
     audio,
     onRecordMistake: async (question, charId) => {
       try {
@@ -931,6 +958,31 @@ function enterHub() {
       await persistGameState();
       toast(`미니게임 클리어! ${charName || '파트너'} 호감도 +${affinityBonus} · BPM +${bpmBonus}`, 'success');
     },
+    onFocusReward: async ({ charId, charName, minutes = 25, affinityBonus = 5, bpmBonus = 6, starBonus = 40 } = {}) => {
+      const gs = state.gameState;
+      if (gs && charId) {
+        gs.affinities[charId] = Math.max(0, Math.min(100, (gs.affinities?.[charId] || 0) + Number(affinityBonus || 0)));
+        gs.bpm[charId] = Math.max(58, Math.min(165, (gs.bpm?.[charId] || 70) + Number(bpmBonus || 0)));
+      }
+      await persistGameState();
+      toast(`🍅 ${minutes}분 집중 완료! ⭐ +${starBonus} · ${charName || '파트너'} 호감도 +${affinityBonus}`, 'success');
+      if (state.activeView === 'hub') enterHub();
+    },
+    onGiftReward: async ({ charId, charName, giftName, affinityBonus = 4, bpmBonus = 5, isFavorite = false } = {}) => {
+      const gs = state.gameState;
+      if (gs && charId) {
+        gs.affinities[charId] = Math.max(0, Math.min(100, (gs.affinities?.[charId] || 0) + Number(affinityBonus || 0)));
+        gs.bpm[charId] = Math.max(58, Math.min(165, (gs.bpm?.[charId] || 70) + Number(bpmBonus || 0)));
+      }
+      await persistGameState();
+      toast(
+        `${isFavorite ? '💖 취향 저격! ' : '🎁 '} ${charName || '파트너'}에게 「${giftName}」 전달 (호감도 +${affinityBonus})`,
+        'success'
+      );
+      if (state.activeView === 'hub') {
+        enterHub();
+      }
+    },
     onSelectPack: async (packId) => {
       const target = state.packs.find((p) => String(p.id) === String(packId));
       if (!target || String(target.id) === String(state.pack?.id)) return;
@@ -1122,6 +1174,9 @@ function enterGallery(returnTo = 'hub', initialTab = 'cg') {
       pack: state.pack,
       xpStats,
       bookmarks,
+      focusStats: getFocusStats(),
+      giftStats: getGiftState(),
+      streakStats: getDailyStreak(),
     });
     const packGlossary = buildPackGlossaryIndex(state.pack);
     const isJpTheme = String(theme || '').startsWith('japanese_');
@@ -1135,7 +1190,7 @@ function enterGallery(returnTo = 'hub', initialTab = 'cg') {
               const unlocked = unlockedSet.has(cg.cgId);
               const charObj = getCharacterById(cg.charId);
               const themedMeta = charObj ? getThemedCharacterMeta(charObj, theme, { profile: state.profile }) : null;
-              const themedRoleTitle = themedMeta?.title || '스터디 파트너';
+              const themedRoleTitle = themedMeta?.roleSubtitle || themedMeta?.subject || '스터디 파트너';
               return `
                 <article class="cg-card" data-cg-id="${esc(cg.cgId)}" style="${unlocked ? 'cursor:pointer;' : ''}">
                   <div class="cg-thumb ${unlocked ? '' : 'is-locked'}">
@@ -1232,7 +1287,7 @@ function enterGallery(returnTo = 'hub', initialTab = 'cg') {
           <button type="button" class="btn btn-ghost btn-sm" id="gallery-back-btn">${svgIcon('back')} 돌아가기</button>
           <div>
             <h1 class="top-bar-title">추억 &amp; 성취 아카이브</h1>
-            <div class="top-bar-sub">이벤트 CG(${unlockedSet.size}/${cgs.length}) · 업적 도감(${achSummary.unlockedCount}/${achSummary.totalCount}) · 저장한 명대사(${bookmarks.length})</div>
+            <div class="top-bar-sub">CG ${unlockedSet.size}/${cgs.length} · 업적 ${achSummary.unlockedCount}/${achSummary.totalCount} · 명대사 ${bookmarks.length}</div>
           </div>
         </div>
       </div>

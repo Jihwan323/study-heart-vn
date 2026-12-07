@@ -134,6 +134,38 @@ export const ACHIEVEMENT_DEFS = [
     desc: '최종 결전 시험과 스터디 로맨스 엔딩을 달성했다.',
     check: ({ hasEnding }) => hasEnding,
   },
+  {
+    id: 'ach_focus_1',
+    icon: '🍅',
+    category: '집중',
+    title: '첫 집중 타이머 완주',
+    desc: '포모도로 집중 스튜디오에서 첫 세션을 끝까지 완료했다.',
+    check: ({ focusSessions }) => focusSessions >= 1,
+  },
+  {
+    id: 'ach_focus_60',
+    icon: '⏱️',
+    category: '집중',
+    title: '60분 딥포커스 달성',
+    desc: '누적 집중 타이머 60분 이상을 채우며 몰입 루틴을 만들었다.',
+    check: ({ focusMinutes }) => focusMinutes >= 60,
+  },
+  {
+    id: 'ach_gift_1',
+    icon: '🎁',
+    category: '로맨스',
+    title: '마음을 담은 첫 선물',
+    desc: '선물 부티크에서 파트너에게 스터디 스타 선물을 전했다.',
+    check: ({ totalGifts }) => totalGifts >= 1,
+  },
+  {
+    id: 'ach_streak_3',
+    icon: '🔥',
+    category: '루틴',
+    title: '3일 연속 스터디 출석',
+    desc: '3일 이상 연속으로 학습 캘린더에 출석 도장을 찍었다.',
+    check: ({ streakDays }) => streakDays >= 3,
+  },
 ];
 
 export function evaluateAchievements({
@@ -142,6 +174,9 @@ export function evaluateAchievements({
   pack = {},
   xpStats = null,
   bookmarks = [],
+  focusStats = null,
+  giftStats = null,
+  streakStats = null,
 } = {}) {
   const gs = gameState || {};
   const totalConcepts = Array.isArray(pack?.concepts) ? pack.concepts.length : 0;
@@ -157,6 +192,10 @@ export function evaluateAchievements({
   const maxAffinity = affinityVals.length > 0 ? Math.max(...affinityVals) : 0;
   const bookmarkCount = Array.isArray(bookmarks) ? bookmarks.length : 0;
   const hasEnding = Boolean(gs.endingReached || gs.phase === 'ended');
+  const focusSessions = Number(focusStats?.sessions || 0);
+  const focusMinutes = Number(focusStats?.totalMinutes || 0);
+  const totalGifts = Number(giftStats?.totalGifts || 0);
+  const streakDays = Number(streakStats?.count || 0);
 
   const metrics = {
     day,
@@ -171,6 +210,10 @@ export function evaluateAchievements({
     maxAffinity,
     bookmarkCount,
     hasEnding,
+    focusSessions,
+    focusMinutes,
+    totalGifts,
+    streakDays,
     xp: Number(xpStats?.xp || 0),
   };
 
