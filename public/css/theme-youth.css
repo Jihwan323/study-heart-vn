@@ -1,0 +1,44 @@
+/* Youth Theme: "봄날 스터디 노트" — Warm ivory paper, terracotta ink, cobalt & sage planner accents */
+[data-theme="youth"] {
+  --bg: #FAF6EF;
+  --surface: #FFFDF9;
+  --surface-2: #F3ECE0;
+  --ink: #23211E;
+  --ink-muted: #6E665C;
+
+  --accent: #C85A53;
+  --accent-hover: #B44B44;
+  --accent-ink: #FFFDF9;
+  --accent-soft: rgba(200, 90, 83, 0.11);
+  --accent-border: rgba(200, 90, 83, 0.35);
+
+  --accent-2: #3A5F8A;
+  --sage: #4B7A63;
+  --gold: #B68A45;
+  --gold-soft: rgba(182, 138, 69, 0.14);
+  --gold-border: rgba(182, 138, 69, 0.35);
+
+  --border: rgba(35, 33, 30, 0.12);
+  --border-strong: rgba(35, 33, 30, 0.24);
+
+  --font-serif: 'Gowun Batang', 'Noto Serif KR', Georgia, serif;
+  --font-display: 'Gowun Batang', 'Noto Serif KR', Georgia, serif;
+
+  --title-scrim: linear-gradient(180deg, rgba(35, 33, 30, 0.05) 35%, rgba(35, 33, 30, 0.72) 100%);
+  --dialogue-bg: rgba(255, 253, 249, 0.94);
+  --dialogue-border: rgba(35, 33, 30, 0.22);
+  --dialogue-ink: #23211E;
+
+  --texture-opacity: 0.28;
+  --texture-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E");
+}
+
+[data-theme="youth"] .panel-card,
+[data-theme="youth"] .hub-card {
+  background-image: linear-gradient(transparent 95%, rgba(58, 95, 138, 0.045) 95%);
+  background-size: 100% 28px;
+}
+
+[data-theme="youth"] .planner-rule {
+  border-top: 1px solid rgba(58, 95, 138, 0.18);
+}

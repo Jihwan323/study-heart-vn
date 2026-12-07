@@ -1,0 +1,89 @@
+{
+  "title": "[예제 템플릿] 컴퓨터공학 · 자료구조 & 네트워크 7일 완성",
+  "subject": "자료구조 · 컴퓨터네트워크",
+  "target_mode": "youth",
+  "concepts": [
+    {
+      "id": "tpl_c1",
+      "day": 1,
+      "title": "스택(Stack)과 큐(Queue)의 구조 비교",
+      "subject": "자료구조",
+      "summary": "스택은 가장 나중에 들어온 데이터가 가장 먼저 나가는 LIFO(후입선출) 구조이며 함수 호출 스택에 쓰입니다. 큐는 먼저 들어온 데이터가 먼저 나가는 FIFO(선입선출) 구조로 작업 대기열과 BFS 탐색에 활용됩니다.",
+      "keywords": ["LIFO", "FIFO", "스택", "큐", "BFS"]
+    },
+    {
+      "id": "tpl_c2",
+      "day": 2,
+      "title": "이진 탐색(Binary Search)과 시간 복잡도",
+      "subject": "알고리즘",
+      "summary": "정렬된 배열에서 탐색 범위를 매 단계 절반씩 줄여 나가는 알고리즘입니다. 최악의 경우에도 O(log N)의 빠른 탐색 성능을 보장하지만, 사전에 데이터가 정렬되어 있어야 합니다.",
+      "keywords": ["이진 탐색", "O(log N)", "정렬 필수"]
+    },
+    {
+      "id": "tpl_c3",
+      "day": 4,
+      "title": "TCP vs UDP 전송 계층 프로토콜",
+      "subject": "네트워크",
+      "summary": "TCP는 3-Way Handshake로 연결을 수립하고 흐름·혼잡 제어를 수행하는 신뢰성 있는 프로토콜입니다. UDP는 비연결형으로 오버헤드가 적어 실시간 스트리밍·게임에 적합합니다.",
+      "keywords": ["TCP", "3-Way Handshake", "UDP", "전송 계층"]
+    },
+    {
+      "id": "tpl_c4",
+      "day": 6,
+      "title": "HTTP 상태 코드와 RESTful 메서드",
+      "subject": "웹 기초",
+      "summary": "200번대는 성공(200 OK, 201 Created), 400번대는 클라이언트 오류(400 Bad Request, 403 Forbidden, 404 Not Found), 500번대는 서버 오류를 의미합니다. 조회는 GET, 생성은 POST, 수정은 PUT, 삭제는 DELETE를 사용합니다.",
+      "keywords": ["HTTP", "403 Forbidden", "REST", "상태 코드"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "tpl_q01",
+      "day": 1,
+      "type": "mcq",
+      "prompt": "너비 우선 탐색(BFS)이나 프린터 출력 대기열 구현에 가장 적합한 선입선출(FIFO) 자료구조는?",
+      "choices": ["큐(Queue)", "스택(Stack)", "이진 힙(Heap)", "트라이(Trie)"],
+      "answer": "큐(Queue)",
+      "accepted_answers": ["큐(Queue)", "큐", "Queue"],
+      "explanation": "큐는 먼저 삽입된 원소가 먼저 제거되는 FIFO(First-In First-Out) 자료구조입니다.",
+      "difficulty": 1,
+      "concept_id": "tpl_c1"
+    },
+    {
+      "id": "tpl_q02",
+      "day": 2,
+      "type": "ox",
+      "prompt": "이진 탐색(Binary Search)은 정렬되지 않은 무작위 배열에서도 항상 O(log N) 시간 복잡도로 정확한 탐색이 가능하다.",
+      "choices": ["O", "X"],
+      "answer": "X",
+      "accepted_answers": ["X"],
+      "explanation": "이진 탐색은 데이터가 오름차순 또는 내림차순으로 정렬되어 있어야만 절반씩 범위를 좁힐 수 있습니다.",
+      "difficulty": 1,
+      "concept_id": "tpl_c2"
+    },
+    {
+      "id": "tpl_q03",
+      "day": 4,
+      "type": "cloze",
+      "prompt": "TCP 연결 수립 과정에서 클라이언트와 서버가 SYN, SYN-ACK, ACK 패킷을 주고받는 절차를 [ ___ ]라고 한다.",
+      "choices": ["3-Way Handshake", "4-Way Handshake", "ARP Spoofing", "DNS Lookup"],
+      "answer": "3-Way Handshake",
+      "accepted_answers": ["3-Way Handshake", "3웨이 핸드셰이크"],
+      "explanation": "TCP는 연결 시작 시 3-Way Handshake, 연결 종료 시 4-Way Handshake를 수행합니다.",
+      "difficulty": 2,
+      "concept_id": "tpl_c3"
+    },
+    {
+      "id": "tpl_q04",
+      "day": 6,
+      "type": "mcq",
+      "prompt": "클라이언트가 접근 권한이 없는 보호된 리소스를 요청했을 때 서버가 반환하는 HTTP 상태 코드는?",
+      "choices": ["403 Forbidden", "201 Created", "301 Moved Permanently", "502 Bad Gateway"],
+      "answer": "403 Forbidden",
+      "accepted_answers": ["403 Forbidden", "403"],
+      "explanation": "403 Forbidden은 서버가 요청을 이해했으나 권한 부족 등의 사유로 접근을 거부할 때 사용합니다.",
+      "difficulty": 2,
+      "concept_id": "tpl_c4"
+    }
+  ]
+}

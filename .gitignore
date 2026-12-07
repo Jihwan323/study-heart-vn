@@ -1,0 +1,26 @@
+# Runtime databases & secrets
+data/*.db*
+*.sqlite*
+.env
+.env.*
+*.pem
+*.key
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Release archives & local build outputs
+*.zip
+.wrangler/
+node_modules/
+dist/
+build/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log

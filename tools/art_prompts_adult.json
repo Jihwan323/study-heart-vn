@@ -1,0 +1,157 @@
+[
+  {
+    "rel_path": "ui/title_adult.png",
+    "kind": "ui",
+    "prompt": "Full-bleed 16:9 widescreen illustration. Bright dreamy romantic Korean romance visual novel cover art, soft high-budget 2.5D Korean webtoon illustration aesthetic, warm twilight peach-rose and champagne fairy-light glow, starry indigo-plum sky, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Cozy glamorous Seoul rooftop lounge cafe at romantic twilight, glowing string fairy lights, blooming pink and cream roses, two champagne flutes and a plate of pastel macarons beside an open leather study notebook and rose-gold fountain pen on a marble bistro table, glittering Seoul skyline bokeh."
+  },
+  {
+    "rel_path": "bg/adult_lounge_night.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber candlelight and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Opulent midnight private study lounge, tall dark walnut bookshelves, warm brass reading lamps, tufted burgundy velvet sofa, floor-to-ceiling glass overlooking glittering Seoul city lights, warm candle glow."
+  },
+  {
+    "rel_path": "bg/adult_bar_velvet.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber candlelight and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Intimate high-end velvet jazz cocktail bar at night, polished mahogany counter, backlit amber liquor bottles, crystal tumblers, crimson velvet booths, moody spotlight chiaroscuro."
+  },
+  {
+    "rel_path": "bg/adult_office_dusk.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber sunset and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. High-rise corporate law and M&A executive office at dusk, burnt amber and violet dusk sky over Seoul skyline, sleek dark glass conference table with leather legal briefs and fountain pen."
+  },
+  {
+    "rel_path": "bg/adult_apartment_late.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber candlelight and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Stylish upscale Seoul penthouse apartment study late at night, warm designer table lamp casting amber pools over architectural desk, espresso cup, rain-dappled panoramic window, burgundy cashmere throw."
+  },
+  {
+    "rel_path": "bg/adult_library_rain.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber candlelight and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Quiet grand private graduate archive library during midnight rain, towering dark oak bookshelves, warm amber brass banker lamps (zero green glass), mahogany reading table, rain streaks on tall arched windows."
+  },
+  {
+    "rel_path": "bg/adult_hotel_terrace.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber candlelight and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Luxury five-star Seoul hotel rooftop terrace at midnight, warm golden string lanterns, crystal champagne flutes on dark marble bistro table, blurred golden city skyline bokeh, romantic dark velvet night sky."
+  },
+  {
+    "rel_path": "bg/event_alley_crisis.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir thriller film still and Love and Deepspace dark romance cover aesthetic, dramatic chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Rain-slicked midnight Seoul back-alley in heavy downpour, wet cobblestones reflecting warm amber and crimson neon streaks, blinding twin car headlights cutting through mist from the alley mouth, dark brick walls and steel fire-escape shadows, high-tension noir atmosphere."
+  },
+  {
+    "rel_path": "bg/event_penthouse_storm.png",
+    "kind": "bg",
+    "prompt": "Full-bleed 16:9 widescreen background illustration. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, dramatic amber candlelight and deep burgundy chiaroscuro lighting, cinematic bokeh, ZERO characters, ZERO text, ZERO watermark, ZERO UI frame. Stormy midnight luxury five-star hotel penthouse suite overlooking a storm-swept Seoul night skyline through panoramic floor-to-ceiling windows, jagged silver-violet lightning illuminating rain-lashed glass, flickering amber candles on dark marble table, deep burgundy velvet drapes."
+  },
+  {
+    "rel_path": "sprites/adult_f1_serin.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon visual novel illustration, heartwarming lovable Korean woman beauty, bright sparkling honey-brown eyes with soft catchlights, gentle soft brows, rosy cheeks, warm shy gap-moe smile, soft warm peach studio lighting, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Charming 28-year-old corporate lawyer with silky dark-brown wavy half-up hair and a cute pearl hairpin, wearing a soft blush-ivory silk ribbon blouse under a tailored cream tweed jacket."
+  },
+  {
+    "rel_path": "sprites/adult_f2_yujin.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon visual novel illustration, heartwarming lovable Korean woman beauty, bright sparkling warm brown eyes with soft catchlights, gentle soft brows, soft pink blush, playful cute affectionate smile, soft warm peach studio lighting, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Sweet charming 27-year-old jazz-cafe owner with fluffy chestnut wavy hair, tiny gold heart earrings, wearing a cozy soft rose-berry knit cardigan over an off-white lace camisole and pearl necklace."
+  },
+  {
+    "rel_path": "sprites/adult_f3_chaeun.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon visual novel illustration, heartwarming lovable Korean woman beauty, gentle sparkling warm eyes behind cute thin round rose-gold glasses, soft airy bangs and silky chocolate brown hair, sweet gentle bashful smile, soft rosy cheeks, soft warm peach studio lighting, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Lovely 29-year-old psychology researcher wearing a cozy pastel cream-lavender knit cardigan over a crisp white Peter-Pan collar blouse, holding a pastel hardcover notebook."
+  },
+  {
+    "rel_path": "sprites/adult_f4_irene.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon visual novel illustration, heartwarming lovable Korean woman beauty, bright warm hazel-brown eyes with sparkles, gentle curved brows, radiant affectionate smile, soft rosy cheeks, soft warm peach studio lighting, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Graceful cute 30-year-old magazine editor with glossy wavy caramel-auburn hair and pearl stud earrings, wearing a soft peach-champagne satin bow blouse under a tailored cream-rose cropped jacket."
+  },
+  {
+    "rel_path": "sprites/adult_f5_soyeon.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon visual novel illustration, heartwarming lovable Korean woman beauty, bright lively sparkling amber-brown eyes, silky bouncy chestnut layered hair with a cute pearl ribbon hairclip, radiant heart-melting sweet smile and soft peach blush, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Cute energetic 26-year-old MBA study partner wearing a soft berry-pink knit sweater over a cream collared shirt."
+  },
+  {
+    "rel_path": "sprites/adult_bf_m_geonwoo.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, NO green rim lighting. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 28-year-old Korean adult actor beauty, luminous realistic skin texture, warm expressive brown eyes, dramatic amber chiaroscuro lighting, tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 28-year-old dependable law-school colleague, neat silky dark hair, crisp navy dress shirt with rolled-up sleeves and silver wristwatch, easygoing charismatic smile."
+  },
+  {
+    "rel_path": "sprites/adult_m1_jaehyun.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, NO green rim lighting. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 30-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering seductive brooding eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 30-year-old ruthless M&A strategist, sharp sculpted jawline, swept-back raven hair, tailored obsidian black suit with crisp white shirt and loosened burgundy silk tie, intense gaze."
+  },
+  {
+    "rel_path": "sprites/adult_m2_siwoo.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, NO green rim lighting. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 29-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering seductive dark eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 29-year-old mysterious private cocktail lounge owner, tousled silky dark-chocolate hair, midnight-plum velvet dress shirt unbuttoned slightly at collar, silver rings, alluring half-smile."
+  },
+  {
+    "rel_path": "sprites/adult_m3_minhyuk.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, NO green rim lighting. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 31-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering piercing intellectual eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 31-year-old celebrated neuroscientist and night lecturer, refined dark hair, gold-rimmed glasses, charcoal tailored waistcoat over ivory dress shirt with dark burgundy tie, intense captivating gaze."
+  },
+  {
+    "rel_path": "sprites/adult_m4_jungwon.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, NO green rim lighting. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 28-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering dangerous warm amber eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 28-year-old charming literary editor, soft dark waves, camel cashmere tailored coat draped over fitted black turtleneck sweater, subtle knowing smirk."
+  },
+  {
+    "rel_path": "sprites/adult_m5_taehyun.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, NO green rim lighting. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 27-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering confident eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 27-year-old daring architecture director, sharp undercut dark hair, crisp ivory-white silk dress shirt with sleeves rolled to forearms and dark slate trousers, relaxed charismatic smirk."
+  },
+  {
+    "rel_path": "sprites/adult_bf_f_jiyeon.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon visual novel illustration, cute friendly 28-year-old Korean woman beauty, sparkling warm dark-brown eyes, soft chocolate bob hair with wispy bangs, bright cheerful playful grin, warm studio lighting, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Witty lovable 28-year-old colleague and best friend wearing a soft oat-cream cardigan over a neat ivory striped blouse."
+  },
+  {
+    "rel_path": "cg/adult_f1_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cute-romantic visual novel event CG. Bright lovable 2.5D semi-realistic Korean romance webtoon illustration, sparkling honey-brown eyes, soft warm peach-rose fairy lighting, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Charming 28-year-old Korean woman corporate lawyer (wavy dark-brown half-up hair with pearl clip, blush-ivory silk blouse and cream tweed jacket) blushing sweetly with a shy gap-moe smile as she slides an iced strawberry latte and pastel study note across a warm lamp-lit desk toward the viewer."
+  },
+  {
+    "rel_path": "cg/adult_f2_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cute-romantic visual novel event CG. Bright lovable 2.5D semi-realistic Korean romance webtoon illustration, sparkling warm eyes, soft golden-rose fairy-light bokeh, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Sweet 27-year-old Korean woman jazz-cafe owner (fluffy chestnut waves, rose-berry knit cardigan, tiny gold heart earrings) resting her cheek in one hand with a playful rosy blush and heart-melting smile across an intimate fairy-lit lounge table."
+  },
+  {
+    "rel_path": "cg/adult_f3_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cute-romantic visual novel event CG. Bright lovable 2.5D semi-realistic Korean romance webtoon illustration, gentle sparkling eyes, warm amber window light, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Adorable 29-year-old Korean woman psychology researcher (airy bangs, chocolate brown hair, thin round rose-gold glasses, cream-lavender cardigan) adjusting her glasses with a cute bashful blush as she leans over shared books beside a rain-dappled library window."
+  },
+  {
+    "rel_path": "cg/adult_f4_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cute-romantic visual novel event CG. Bright lovable 2.5D semi-realistic Korean romance webtoon illustration, sparkling warm hazel eyes, soft peach twilight and string lights, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Charming 30-year-old Korean woman magazine editor (glossy caramel-auburn waves, peach-champagne bow blouse, cream-rose jacket) smiling tenderly with a soft blush on a cozy Seoul twilight balcony with blooming roses and fairy lights."
+  },
+  {
+    "rel_path": "cg/adult_f5_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cute-romantic visual novel event CG. Bright lovable 2.5D semi-realistic Korean romance webtoon illustration, sparkling amber eyes, warm golden-rose terrace light, ZERO nudity, ZERO text, ZERO watermark, ZERO UI frame. Cute bright 26-year-old Korean woman MBA partner (layered chestnut hair with pearl ribbon clip, berry-pink knit sweater) leaning closely on a cozy Seoul hotel terrace sofa under twilight city lights with a teasing sweet smile."
+  },
+  {
+    "rel_path": "cg/adult_m1_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cinematic visual novel event CG. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 30-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering seductive brooding eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 30-year-old man ruthless M&A strategist in tailored obsidian black suit and crisp white shirt, standing inches away in a dusk high-rise executive office, loosening his burgundy silk tie with one hand while pinning the viewer with an intense brooding gaze against the glass skyline window."
+  },
+  {
+    "rel_path": "cg/adult_m2_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cinematic visual novel event CG. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 29-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering seductive eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 29-year-old man private cocktail lounge owner wearing dark plum velvet shirt open at collar and silver rings, leaning across a candlelit mahogany bar counter, fingertips lightly tilting the viewer's chin in warm amber glow, breathless close-range eye contact."
+  },
+  {
+    "rel_path": "cg/adult_m3_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cinematic visual novel event CG. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 31-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering piercing eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 31-year-old man celebrated neuroscientist wearing gold-rimmed glasses and charcoal waistcoat over ivory dress shirt in a rain-streaked private library at midnight, leaning close in amber desk lamp light, gently brushing back a strand of hair near viewer's face with intense captivating gaze."
+  },
+  {
+    "rel_path": "cg/adult_m4_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cinematic visual novel event CG. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 28-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering dangerous warm eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 28-year-old man literary editor wearing camel cashmere coat over black turtleneck, standing close beside a rain-streaked window in a late-night penthouse study, warm dangerous smile, one hand bracing the window frame beside annotated manuscripts."
+  },
+  {
+    "rel_path": "cg/adult_m5_cg.png",
+    "kind": "cg",
+    "prompt": "Full-bleed 16:9 widescreen cinematic visual novel event CG. High-budget 2.5D semi-realistic Korean mature romance visual novel illustration, luxury K-drama noir film still and Love and Deepspace dark romance cover aesthetic, breathtakingly handsome 27-year-old Korean adult actor beauty, luminous realistic skin texture, smoldering confident eyes, dramatic amber candlelight and deep burgundy chiaroscuro lighting, luxury silk and tailored eveningwear, STRICTLY ZERO nudity, ZERO explicit sexual acts, ZERO text, ZERO watermark, ZERO UI frame. 27-year-old man architecture director in crisp white rolled-sleeve silk dress shirt on a midnight Seoul hotel terrace overlooking golden city lights, warm romantic close embrace silhouette near architectural sketches and crystal champagne glasses, tender intense gaze."
+  }
+]

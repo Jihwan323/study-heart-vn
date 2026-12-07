@@ -1,0 +1,157 @@
+[
+  {
+    "rel_path": "ui/title_youth.png",
+    "kind": "ui",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Sunlit cherry-blossom campus rooftop study bench overlooking golden spring Seoul skyline, open cream leather notebook, fountain pen and crimson silk ribbons floating in warm petal-filled breeze, breathtaking volumetric sunset clouds and dreamy lens flare."
+  },
+  {
+    "rel_path": "bg/youth_classroom_morning.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Sunlit Korean high school classroom in bright morning golden hour, tall windows with translucent fluttering white curtains, polished wooden desks with textbooks, cherry blossoms blooming outside under luminous sky clouds."
+  },
+  {
+    "rel_path": "bg/youth_library_afternoon.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Grand cozy Korean school library in warm golden afternoon sunlight, tall dark-oak bookshelves, floating dust motes in diagonal sunbeams across oak study tables with warm brass reading lamps."
+  },
+  {
+    "rel_path": "bg/youth_rooftop_sunset.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Korean school rooftop at dramatic crimson-amber sunset, chain-link fence overlooking glowing pastel Seoul skyline and radiant clouds, wooden bench with study notebooks."
+  },
+  {
+    "rel_path": "bg/youth_cafe_study.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Warm aesthetic Korean study cafe interior, glowing amber pendant lights, wooden booth table with two iced lattes and open study binders, soft golden-hour window bokeh."
+  },
+  {
+    "rel_path": "bg/youth_room_night.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic moonlight and warm desk-lamp lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Cozy Korean bedroom study desk at quiet midnight, warm golden lamp illuminating open notebooks and fountain pen, silver moonlight and blurred city lights beyond window."
+  },
+  {
+    "rel_path": "bg/youth_exam_hall.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, crisp morning daylight, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Crisp bright Korean exam hall classroom before test start, neat rows of wooden desks with blank papers and pencils, clear morning sky through tall sunlit windows, dramatic focused atmosphere."
+  },
+  {
+    "rel_path": "bg/event_gyeongju_night.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic twilight and lantern lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Atmospheric Gyeongju historic sanctuary at deep twilight night, illuminated Bulguksa temple wooden eaves, stone pagodas and rolling Cheonmachong royal tumuli silhouettes reflected in still Wolji pond under starry indigo-amber sky."
+  },
+  {
+    "rel_path": "bg/event_amusement_park.png",
+    "kind": "bg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel background illustration, Love and Deepspace and luxury Korean drama cinematography aesthetic, cinematic night neon-gold lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Thrilling Korean amusement park night opening, towering glowing golden-crimson roller coaster loops and a giant illuminated Ferris wheel sparkling over romantic bokeh lights and deep twilight sky."
+  },
+  {
+    "rel_path": "sprites/youth_f1_seoyeon.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon illustration, lovely approachable Korean young woman beauty, big sparkling warm-brown eyes, soft brows, cute gentle affectionate smile with faint rosy blush, silky dark chestnut hair, ZERO text, ZERO watermark, ZERO UI frame. Sweet caring student council president wearing a tailored navy blazer over crisp white blouse and crimson ribbon bow, cradling a slim burgundy notebook."
+  },
+  {
+    "rel_path": "sprites/youth_f2_harin.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean young woman face, luminous realistic skin lighting, hyper-detailed sparkling amber-brown eyes, silky realistic high auburn ponytail with loose face-framing strands, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Energetic track-club ace wearing a soft cream knit cardigan over crisp white collared blouse with coral ribbon, subtle rosy tsundere blush and glancing expression."
+  },
+  {
+    "rel_path": "sprites/youth_f3_yuna.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean young woman face, luminous realistic skin lighting, hyper-detailed expressive violet-brown eyes behind thin round gold-rimmed glasses, silky dark brown twin low braids, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Soft-spoken honor student wearing a lavender knit vest over crisp white blouse, gentle shy smile, cradling a cream hardcover book."
+  },
+  {
+    "rel_path": "sprites/youth_f4_sia.png",
+    "kind": "sprite",
+    "prompt": "Waist-up three-quarter standing visual novel character sprite facing viewer, centered with comfortable headroom, vertical 3:4 portrait, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories. Bright adorable 2.5D semi-realistic Korean romance webtoon illustration, lovely approachable Korean young woman beauty, gentle sparkling violet-brown eyes, soft friendly brows, sweet cute shy smile with light rosy blush, silky jet-black straight hair with silver music-note hairpin, ZERO text, ZERO watermark, ZERO UI frame. Gentle prodigy pianist wearing a tailored charcoal-gray vest over crisp white blouse and dark navy ribbon tie."
+  },
+  {
+    "rel_path": "sprites/youth_f5_jiwoo.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean young woman face, luminous realistic skin lighting, hyper-detailed glowing warm amber eyes, silky caramel-brown wavy hair with crimson hairclip, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Radiant childhood friend wearing a stylish light-blue denim jacket layered over a sunny golden-yellow hoodie, bright affectionate smile."
+  },
+  {
+    "rel_path": "sprites/youth_bf_m_minjae.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean young man face, luminous realistic skin lighting, hyper-detailed warm dark-brown eyes, silky textured dark hair, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Cheerful dependable best friend wearing a navy-and-cream varsity jacket over white crew tee, warm charismatic grin."
+  },
+  {
+    "rel_path": "sprites/youth_m1_dohyun.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean young man face, luminous realistic skin lighting, hyper-detailed calm dark eyes behind sleek rectangular glasses, silky neatly parted black hair, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Stoic top-rank student council vice president wearing a crisp tailored navy blazer, white dress shirt, and burgundy silk tie, composed aristocratic gaze."
+  },
+  {
+    "rel_path": "sprites/youth_m2_taeyang.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean young man face, luminous realistic skin lighting, hyper-detailed warm golden-brown eyes, silky tousled chestnut-brown hair, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Sunny athletic basketball ace wearing a dark charcoal zip hoodie layered under a crimson-and-navy bomber jacket, bright irresistible smile."
+  },
+  {
+    "rel_path": "sprites/youth_m3_seojun.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean young man face, luminous realistic skin lighting, hyper-detailed gentle hazel-brown eyes, silky soft wavy honey-brown hair, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Gentle art-club senior wearing a cozy cream cable-knit sweater over a pale sky-blue collared shirt, tender reassuring smile."
+  },
+  {
+    "rel_path": "sprites/youth_m4_eunwoo.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean young man face, luminous realistic skin lighting, hyper-detailed mysterious slate-blue eyes, silky slightly long raven-black hair framing sharp cheekbones, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Aloof music prodigy wearing a charcoal turtleneck under a tailored midnight-navy wool coat, cool captivating gaze."
+  },
+  {
+    "rel_path": "sprites/youth_m5_hyunjin.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean young man face, luminous realistic skin lighting, hyper-detailed lively amber eyes, silky tousled warm-brown hair, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Playful childhood friend wearing a burnt-orange-accented cream cardigan over crisp white tee, warm teasing confident grin."
+  },
+  {
+    "rel_path": "sprites/youth_bf_f_sujin.png",
+    "kind": "sprite",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean young woman face, luminous realistic skin lighting, hyper-detailed bright dark-brown eyes, silky chin-length chocolate bob hair with gold hairpin, waist-up three-quarter standing pose facing slightly toward viewer, centered with comfortable headroom, PURE FLAT SOLID #00FF00 NEON CHROMA-GREEN STUDIO BACKGROUND, zero drop shadow, zero floor gradient, zero background props, NO green clothing, NO green hair, NO green eyes, NO green accessories, vertical 3:4 portrait, ZERO text, ZERO watermark, ZERO UI frame. Energetic stylish best friend wearing a cozy beige cardigan over a crisp striped blouse, cheerful lively smile."
+  },
+  {
+    "rel_path": "cg/youth_f1_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Close-up romantic still of Seoyeon (dark chestnut hair, navy blazer, crimson ribbon) leaning closely beside viewer at a sunlit window desk over one shared open textbook, soft rosy blush, golden dust motes and breathless eye contact."
+  },
+  {
+    "rel_path": "cg/youth_f2_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic K-drama still of Harin (high auburn ponytail, cream cardigan) on a golden sunset rooftop, warm breeze sweeping her hair as she shyly hands over study flashcards with a flustered affectionate blush."
+  },
+  {
+    "rel_path": "cg/youth_f3_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Yuna (silky twin braids, thin round gold glasses, lavender knit vest) across a sunlit library desk, fingers nearly brushing over an open book in warm amber sunbeams, shy luminous smile."
+  },
+  {
+    "rel_path": "cg/youth_f4_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Sia (sleek jet-black hair, silver hairpin, tailored gray vest) seated beside a glossy grand piano in an empty golden-hour music room with sheet music, turning with a rare tender gaze."
+  },
+  {
+    "rel_path": "cg/youth_f5_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly gorgeous Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Jiwoo (warm glowing amber eyes, denim jacket over yellow hoodie) in a warm study cafe booth with soft latte steam rising, leaning forward resting chin on hand with sparkling affectionate smile."
+  },
+  {
+    "rel_path": "cg/youth_m1_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic K-drama still of Dohyun (sleek rectangular glasses, crisp navy blazer, burgundy tie) adjusting his glasses while leaning close over a shared desk in golden twilight classroom light, unexpectedly soft heart-stopping gaze."
+  },
+  {
+    "rel_path": "cg/youth_m2_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Taeyang (tousled chestnut hair, bomber jacket over hoodie) leaning close by a sunset rooftop fence playfully holding a chilled drink near viewer's cheek, radiant golden breeze and irresistible grin."
+  },
+  {
+    "rel_path": "cg/youth_m3_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic golden-hour lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Seojun (soft wavy honey-brown hair, cream sweater over pale blue collared shirt) in a warm sunlit art studio, holding a shared sketch closely with tender eye contact and gentle smile."
+  },
+  {
+    "rel_path": "cg/youth_m4_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic twilight streetlight lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Eunwoo (raven-black hair, charcoal turtleneck, tailored navy coat) beside a glowing twilight cafe window, leaning close while sharing one wired earphone, intense slate-blue gaze."
+  },
+  {
+    "rel_path": "cg/youth_m5_cg.png",
+    "kind": "cg",
+    "prompt": "High-budget 2.5D semi-realistic Korean romance visual novel illustration, Love and Deepspace and luxury Korean drama cover art aesthetic, breathtakingly handsome Korean face, luminous realistic skin lighting, hyper-detailed expressive eyes, silky realistic hair, cinematic warm desk-lamp lighting, full-bleed 16:9 widescreen, ZERO text, ZERO watermark, ZERO UI frame. Romantic still of Hyunjin (tousled warm-brown hair, orange-accent cream cardigan) across a cozy lamp-lit midnight study desk, smiling warmly as he slides a steaming cocoa mug and folded note across the wood."
+  }
+]

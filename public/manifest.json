@@ -1,0 +1,19 @@
+{
+  "name": "STUDY//HEART — 학습 미연시",
+  "short_name": "STUDY//HEART",
+  "description": "나의 학습 자료로 7일간 공략하는 맞춤형 스터디 로맨스 비주얼 노벨",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF6EF",
+  "theme_color": "#FAF6EF",
+  "icons": [
+    {
+      "src": "/assets/ui/title_youth.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

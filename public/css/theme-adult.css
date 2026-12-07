@@ -1,0 +1,105 @@
+/* Adult Theme: "MIDNIGHT HEART · 19+" — Soft Velvet Plum, Rose-Berry & Champagne Blush */
+[data-theme="adult"] {
+  --bg: #1D1520;
+  --surface: #281E2D;
+  --surface-2: #35273B;
+  --ink: #FFF6F9;
+  --ink-muted: #DFC6D6;
+
+  --accent: #E85D88;
+  --accent-hover: #F5739C;
+  --accent-ink: #FFFDFD;
+  --accent-soft: rgba(232, 93, 136, 0.22);
+  --accent-border: rgba(247, 201, 155, 0.45);
+
+  --accent-2: #F7C99B;
+  --sage: #9DC3B2;
+  --gold: #F7C99B;
+  --gold-soft: rgba(247, 201, 155, 0.16);
+  --gold-border: rgba(247, 201, 155, 0.42);
+
+  --border: rgba(247, 201, 155, 0.18);
+  --border-strong: rgba(247, 201, 155, 0.36);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+
+  --font-serif: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif;
+  --font-display: 'Cormorant Garamond', 'Noto Serif KR', Georgia, serif;
+
+  --shadow-sm: 0 6px 18px rgba(15, 7, 19, 0.35);
+  --shadow-md: 0 14px 34px rgba(15, 7, 19, 0.46);
+  --shadow-lg: 0 24px 56px rgba(15, 7, 19, 0.62);
+
+  --title-scrim: linear-gradient(180deg, rgba(29, 21, 32, 0.08) 32%, rgba(29, 21, 32, 0.84) 100%);
+  --dialogue-bg: rgba(34, 24, 39, 0.92);
+  --dialogue-border: rgba(245, 168, 198, 0.42);
+  --dialogue-ink: #FFF6F9;
+
+  --texture-opacity: 0.24;
+  --texture-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.14'/%3E%3C/svg%3E");
+}
+
+/* Animated SVG ECG Heartbeat Waveform */
+.ecg-strip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(245, 168, 198, 0.32);
+  background: rgba(232, 93, 136, 0.16);
+}
+
+.ecg-svg {
+  width: 96px;
+  height: 22px;
+  overflow: visible;
+}
+
+.ecg-path {
+  fill: none;
+  stroke: #F7A8C4;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 180;
+  stroke-dashoffset: 180;
+  animation: ecgSweep 2.2s linear infinite;
+}
+
+@keyframes ecgSweep {
+  0% {
+    stroke-dashoffset: 180;
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.55;
+  }
+}
+
+[data-theme="adult"] .title-artwork::before,
+[data-theme="adult"] .title-artwork::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 26px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+[data-theme="adult"] .title-artwork::before {
+  top: 0;
+  background: linear-gradient(180deg, rgba(29, 21, 32, 0.48), transparent);
+}
+
+[data-theme="adult"] .title-artwork::after {
+  bottom: 0;
+  background: linear-gradient(0deg, rgba(29, 21, 32, 0.55), transparent);
+}
